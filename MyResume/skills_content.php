@@ -1,7 +1,7 @@
 <?php
 include 'includes/config.php'; // Include your database connection
 
-// Fetch skills data from the database
+
 $sql = "SELECT skill, percentage FROM skills"; // Replace 'skills' with your actual table name
 $result = $con->query($sql);
 
