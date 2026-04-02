@@ -34,12 +34,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $fblink = isset($_POST['fblink']) ? $_POST['fblink'] : '';
     $iglink = isset($_POST['iglink']) ? $_POST['iglink'] : '';
     $ghlink = isset($_POST['ghlink']) ? $_POST['ghlink'] : '';
+	$ttlink = isset($_POST['ttlink']) ? $_POST['ttlink'] : '';
 
     // Update user information
     $sql = "UPDATE user_info 
             SET name='$name', career='$career', age=$age, email='$email', 
                 phone_number='$phone_number', location='$location', freelance='$freelance', birth='$birth', degree='$degree', website='$website', about_desc='$about_desc' , roles='$roles' , hsstrand='$hsstrand' , hsyr='$hsyr' , hsschool='$hsschool' , hsdesc='$hsdesc' , yrgrad='$yrgrad' , uni='$uni' , cdesc='$cdesc'
-                 , fblink='$fblink' , iglink='$iglink' , ghlink='$ghlink'
+                 , fblink='$fblink' , iglink='$iglink' , ghlink='$ghlink' , ttlink='$ttlink'
             WHERE id=$id";
 
 if ($_FILES['bgimg']['error'] == 0) {

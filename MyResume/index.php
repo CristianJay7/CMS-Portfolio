@@ -2,6 +2,7 @@
 <?php include 'facts_content.php';?>
 <?php include 'skills_content.php';?>
 <?php include'includes/config.php'; ?>
+<?php include'includes/icon.php'; ?>
 
 
 
@@ -173,7 +174,7 @@
                     <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
                     <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Portfolio</span></a></li>
                     <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-                    <li><a href="login.php" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Manage</span></a></li>
+                     <!-- <li><a href="login.php" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Manage</span></a></li>-->
                   </ul>
                 </nav>
               </header>
@@ -188,7 +189,11 @@
                 <?php echo $fblink; ?>
                 <?php echo $iglink; ?>
                 <?php echo $ghlink; ?>
-                <a href="#" class="github"><i class="bx bxl-telegram"></i></a>
+				  <?php echo $ttlink; ?>
+                
+			
+				 <a href="#" class="telegram"><i class="bx bxl-twitter"></i></a>
+				 <a href="#" class="telegram"><i class="bx bxl-telegram"></i></a>
             </div>
         </div>
       </section>
@@ -196,47 +201,53 @@
       <main id="main">
 
 <!-- About Section  -->
-      <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>About</h2>
-            <?php echo $aboutContent; ?>
+     <section id="about" class="about">
+  <div class="container" data-aos="fade-up">
+
+    <div class="section-title">
+      <h2>About</h2>
+      <?php echo $aboutContent; ?>
+    </div>
+
+    <div class="row align-items-center"> <!-- ★ Vertically center both columns -->
+
+      <div class="col-lg-4 d-flex justify-content-center">
+        <?php echo $img; ?>
+      </div>
+
+      <div class="col-lg-8 content">
+        <?php echo $career; ?>
+
+        <div class="row">
+          <div class="col-lg-6">
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <?php echo $birth; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <?php echo $website; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <?php echo $phone_number; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <?php echo $location; ?></li>
+            </ul>
           </div>
 
-          <div class="row">
-            <div class="col-lg-4">
-                  <?php echo $img; ?>
-                </div>
-                  <div class="col-lg-8 pt-4 pt-lg-0 content">
-                    <br><br><br><br>
-                    <?php echo $career; ?>
-                        <div class="row">
-                            <div class="col-lg-6">
-                              <ul>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <?php echo $birth; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <?php echo $website; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <?php echo $phone_number; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <?php echo $location; ?></li>
-                              </ul>
-                            </div>
-
-                            <div class="col-lg-6">
-                              <ul>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <?php echo $age; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <?php echo $degree; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <?php echo $email; ?></li>
-                                <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <?php echo $freelance; ?></li>
-                              </ul>
-                            </div>
-                        </div>
-
-                    <p class="fst-italic">
-                      Currently taking On-The-Job Training at Eastwest Bank.
-                    </p>
-                </div>
-            </div>
+          <div class="col-lg-6">
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <?php echo $age; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <?php echo $degree; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <?php echo $email; ?></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <?php echo $freelance; ?></li>
+            </ul>
+          </div>
         </div>
-      </section>
+
+        <p class="fst-italic">
+          Currently working at Zamboanga Doctors' Hospital.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- End About Section -->
 
     <!-- Facts Section -->
@@ -448,10 +459,12 @@
 
         </div>
         <br>
-        <a href="https://drive.google.com/file/d/1RLr2QX0VUiKL3HAcjgD0UHrzjQyHwxoD/view" ><button  class="btn active">
-    <i class="fa fa-download"></i> View Cv
-    </button>
-    </a>
+       <a href="https://docs.google.com/document/d/1B5Fyx61zrpVbSjenbb26gAbPkONiJPOU/edit?usp=drive_link&ouid=116332765908012288123&rtpof=true&sd=true" target="_blank">
+  <button class="btn active">
+    <i class="fa fa-download"></i> View CV
+  </button>
+</a>
+
       </div>
     </section><!-- End Resume Section -->
 
@@ -472,9 +485,13 @@
     </section>-->
   
  <!-- Service Section  -->
+ <section id="portfolio">
+
  <?php 
    include ('includes/portfolio.php'); 
-  ?>   
+  ?> 
+ </section>
+   
 
 
 

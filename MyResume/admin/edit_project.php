@@ -55,6 +55,12 @@ if (isset($_GET['id']) && !empty($_GET['id'])) {
             <input type="text" class="form-control" name="category" value="<?php echo $project['category']; ?>" required><br>
 
                 </div>
+
+                <div class="form-group">
+                  <label for="detailos">Details:</label>
+            <input type="text" class="form-control" name="details" value="<?php echo $project['details']; ?>" required><br>
+
+                </div>
                  <img src="<?php echo $project['image_path']; ?>" alt="Existing Image" style="max-width: 200px; max-height: 200px;">
             <br>
                 <div class="form-group">

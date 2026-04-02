@@ -1,0 +1,21 @@
+<div class="form-group">  
+        <input type="hidden" name="id" value="<?php echo $row['id']; ?>">
+        <label for="clients">Clients:</label>
+      
+		<input type="text"class="form-control" name="clients" id="clients" value="<?php echo $row['clients']; ?>"> <br>
+
+    </div>
+  <div class="form-group">
+        <label for="projects">Projects:</label>
+        <input type="text" class="form-control" name="projects" id="projects" value="<?php echo $row['projects']; ?>"><br>
+    </div>
+
+     <div class="form-group">
+        <label for="support_hours">Support Hours:</label>
+        <input type="text" class="form-control" name="support_hours" id="support_hours" value="<?php echo $row['support_hours']; ?>"><br>
+     </div>
+
+     <div class="form-group">
+        <label for="awards">Awards:</label>
+        <input type="text"class="form-control" name="awards" id="awards" value="<?php echo $row['awards']; ?>"><br>
+	</div>	<br>

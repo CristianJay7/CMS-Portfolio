@@ -14,6 +14,8 @@ if ($result->num_rows > 0) {
 } else {
     $fblink = '<p>No information available.</p>';
 }
+
+
 $sql = "SELECT * FROM user_info ORDER BY id DESC LIMIT 1"; // Get the latest record
 $result = $con->query($sql);
 
@@ -39,6 +41,21 @@ if ($result->num_rows > 0) {
     $ghlink = '<a href="' . htmlspecialchars($row['ghlink']) . '" class="github"><i class="bx bxl-github"></i></a>';
 } else {
     $ghlink = '<p>No information available.</p>';
+}
+
+
+$sql = "SELECT * FROM user_info ORDER BY id DESC LIMIT 1"; // Get the latest record
+$result = $con->query($sql);
+
+$ttlink = ''; // Initialize the variable
+
+if ($result->num_rows > 0) {
+    $row = $result->fetch_assoc();
+    
+    // Assuming 'facebook' is a column in your database containing the Facebook link
+    $ttlink = '<a href="' . htmlspecialchars($row['ttlink']) . '" class="tiktok"><i class="bx bxl-tiktok"></i></a>';
+} else {
+    $ttlink = '<p>No information available.</p>';
 }
 
 

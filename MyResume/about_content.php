@@ -26,10 +26,12 @@ if ($result->num_rows > 0) {
     $row = $result->fetch_assoc();
     
     // Assuming 'facebook' is a column in your database containing the Facebook link
-    $fblink = '<a href="' . htmlspecialchars($row['fblink']) . '" class="facebook"><i class="bx bxl-facebook"></i></a>';
+    $fblink = '<a href="' . htmlspecialchars($row['fblink']) . '" target="_blank" rel="noopener noreferrer" class="facebook"><i class="bx bxl-facebook"></i></a>';
 } else {
     $fblink = '<p>No information available.</p>';
 }
+
+
 $sql = "SELECT * FROM user_info ORDER BY id DESC LIMIT 1"; // Get the latest record
 $result = $con->query($sql);
 
@@ -39,10 +41,27 @@ if ($result->num_rows > 0) {
     $row = $result->fetch_assoc();
     
     // Assuming 'facebook' is a column in your database containing the Facebook link
-    $iglink = '<a href="' . htmlspecialchars($row['iglink']) . '" class="instagram"><i class="bx bxl-instagram"></i></a>';
+    $iglink = '<a href="' . htmlspecialchars($row['iglink']) . '" target="_blank" rel="noopener noreferrer" class="instagram"><i class="bx bxl-instagram"></i></a>';
 } else {
     $iglink = '<p>No information available.</p>';
 }
+
+
+$sql = "SELECT * FROM user_info ORDER BY id DESC LIMIT 1"; // Get the latest record
+$result = $con->query($sql);
+
+$ttlink = ''; // Initialize the variable
+
+if ($result->num_rows > 0) {
+    $row = $result->fetch_assoc();
+    
+    // Assuming 'facebook' is a column in your database containing the Facebook link
+    $ttlink = '<a href="' . htmlspecialchars($row['ttlink']) . '" target="_blank" rel="noopener noreferrer" class="tiktok"><i class="bx bxl-tiktok"></i></a>';
+} else {
+    $ttlink = '<p>No information available.</p>';
+}
+
+
 $sql = "SELECT * FROM user_info ORDER BY id DESC LIMIT 1"; // Get the latest record
 $result = $con->query($sql);
 
@@ -52,7 +71,7 @@ if ($result->num_rows > 0) {
     $row = $result->fetch_assoc();
     
     // Assuming 'facebook' is a column in your database containing the Facebook link
-    $ghlink = '<a href="' . htmlspecialchars($row['ghlink']) . '" class="github"><i class="bx bxl-github"></i></a>';
+    $ghlink = '<a href="' . htmlspecialchars($row['ghlink']) . '"target="_blank" rel="noopener noreferrer" class="github"><i class="bx bxl-github"></i></a>';
 } else {
     $ghlink = '<p>No information available.</p>';
 }
@@ -268,7 +287,7 @@ if ($result === false) {
 
 if ($result->num_rows > 0) {
     $row = $result->fetch_assoc();
-    $img2 = 'style="background-image: url(\'data:image/jpeg;base64,' . base64_encode($row['bgimg']) . '\'); background-size: cover; background-position: center; background-repeat: no-repeat; background-color: rgba(0, 0, 0, 1);"';
+    $img2 = 'style="background-image: url(\'data:image/jpeg;base64,' . base64_encode($row['bgimg']) . '\'); background-size: cover; background-position: center; background-repeat: no-repeat; background-color: rgba(0, 0, 0, 0.1);"';
 } else {
     $img2 = '<p>No information available.</p>';
 }

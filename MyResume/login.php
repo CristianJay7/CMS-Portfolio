@@ -1,5 +1,6 @@
 <?php
 include_once('includes/config.php');
+include'includes/icon.php'; 
 
 if(isset($_POST['submit'])){
     $username = $_POST['username'];

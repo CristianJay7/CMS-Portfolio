@@ -194,6 +194,11 @@ if ($result->num_rows > 0) {
         <label for="ghlink">Github link:</label>
         <input type="text" class="form-control" name="ghlink" value="<?php echo $row['ghlink']; ?>">
     </div>
+	<div class="form-group">
+        <label for="ttlink">Tiktok link:</label>
+        <input type="text" class="form-control" name="ttlink" value="<?php echo $row['ttlink']; ?>">
+    </div>
+
 
 
     

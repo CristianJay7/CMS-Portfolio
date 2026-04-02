@@ -34,6 +34,7 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
         <th scope="col">ID</th>
         <th scope="col">Title</th>
         <th scope="col">Category</th>
+        <th scope="col">Details</th>
         <th scope="col">Image</th>
         <th scope="col">Actions</th>
         <th scope="col">Actions</th> <!-- New column for actions -->
@@ -56,6 +57,7 @@ if (!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true) {
       echo '<td>' . $row['id'] . '</td>';
       echo '<td>' . $row['title'] . '</td>';
       echo '<td>' . $row['category'] . '</td>';
+      echo '<td>' . $row['details'] . '</td>';
       
       // Display image using file path
       echo '<td><img src="' . $row['image_path'] . '" width="50"></td>';
